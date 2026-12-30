@@ -1,0 +1,1118 @@
+/**
+ * Graphso Frontend Styles
+ */
+.graphso-frontend-wrapper {
+  margin: 18px 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* 1. COMPACT TRIGGER PILL BUTTON BELOW POST */
+.graphso-compact-trigger-bar {
+  display: flex;
+  align-items: center;
+}
+
+.graphso-compact-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 14px 7px 12px;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.graphso-compact-trigger-btn:hover,
+.graphso-compact-trigger-btn.is-open {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+}
+
+.graphso-mini-card-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--graphso-primary, #2563eb);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.graphso-trigger-chevron {
+  display: inline-flex;
+  align-items: center;
+  color: #64748b;
+  transition: transform 0.2s ease;
+}
+
+.graphso-compact-trigger-btn.is-open .graphso-trigger-chevron {
+  transform: rotate(180deg);
+  color: #1d4ed8;
+}
+
+/* 2. COMPACT EXPANDABLE POPOVER / DRAWER */
+.graphso-compact-drawer {
+  margin-top: 10px;
+}
+
+.graphso-compact-drawer-card {
+  max-width: 340px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 14px 34px -8px rgba(15, 23, 42, 0.14);
+  box-sizing: border-box;
+}
+
+.graphso-compact-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  gap: 8px;
+}
+
+.graphso-compact-drawer-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: #334155;
+}
+
+.graphso-compact-header-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.graphso-compact-close-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graphso-compact-close-btn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Miniature scaling for the card inside the compact drawer (Strictly preserves 1:1 and 9:16 aspect ratios + 952:420 / 952:720 image slot ratios) */
+.graphso-mini-preview-scale .graphso-card-container.graphso-aspect-square {
+  max-width: 288px !important;
+  aspect-ratio: 1 / 1 !important;
+  border-radius: 12px !important;
+}
+
+.graphso-mini-preview-scale .graphso-card-container.graphso-aspect-story {
+  max-width: 243px !important;
+  aspect-ratio: 9 / 16 !important;
+  border-radius: 12px !important;
+}
+
+.graphso-mini-preview-scale .graphso-news-card-layout.is-square-format {
+  padding: 15px 16px 12px !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  min-height: 0 !important;
+}
+
+.graphso-mini-preview-scale .graphso-news-card-layout.is-story-format {
+  padding: 18px 14px 12px !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: 9 / 16 !important;
+  min-height: 0 !important;
+}
+
+.graphso-mini-preview-scale .graphso-headline {
+  font-size: 11px !important;
+  line-height: 1.42 !important;
+}
+
+.graphso-mini-preview-scale .is-square-format .graphso-news-image-frame {
+  width: 100% !important;
+  aspect-ratio: 952 / 420 !important;
+  height: auto !important;
+  margin-bottom: 8px !important;
+  border-radius: 7px !important;
+}
+
+.graphso-mini-preview-scale .is-story-format .graphso-news-image-frame {
+  width: 100% !important;
+  aspect-ratio: 952 / 720 !important;
+  height: auto !important;
+  margin-bottom: 10px !important;
+  border-radius: 7px !important;
+}
+
+.graphso-mini-preview-scale .graphso-summary-text {
+  font-size: 8.8px !important;
+  line-height: 1.62 !important;
+}
+
+.graphso-mini-preview-scale .graphso-news-body {
+  margin-bottom: 6px !important;
+}
+
+.graphso-mini-preview-scale .graphso-news-footer {
+  padding-top: 7px !important;
+}
+
+.graphso-mini-preview-scale .graphso-site-identity {
+  font-size: 9px !important;
+}
+
+.graphso-mini-preview-scale .graphso-site-handle {
+  font-size: 7.5px !important;
+}
+
+.graphso-mini-preview-scale .graphso-footer-qr {
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.graphso-visitor-size-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #e2e8f0;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.graphso-visitor-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.graphso-visitor-tab.is-active {
+  background: #ffffff;
+  color: #1d4ed8;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+/* Card Container */
+.graphso-card-container {
+  max-width: 580px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.graphso-card-container:hover {
+  transform: translateY(-2px);
+}
+
+/* STANDARD NEWS CARD LAYOUT */
+.graphso-news-card-layout {
+  padding: 24px;
+  background: #ffffff;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  border-radius: 12px;
+}
+
+/* 4 THEME STYLES FOR GRAPHSO NEWS CARD */
+
+/* 1. EDITORIAL NEWS (خبرگزاری رسمی - پس‌زمینه سرمه‌ای استودیو خبر با کادربندی استاندارد) */
+.graphso-theme-editorial {
+  background: linear-gradient(155deg, #0a1738 0%, #0f2759 50%, #163e7c 100%);
+  border: 2px solid rgba(56, 189, 248, 0.4);
+  border-top: 5px solid var(--graphso-primary, #38bdf8);
+  color: #ffffff;
+}
+
+.graphso-editorial-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(37, 99, 235, 0.35);
+  color: #93c5fd;
+  border: 1px solid rgba(147, 197, 253, 0.4);
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.graphso-tag-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #60a5fa;
+}
+
+.graphso-theme-editorial .graphso-headline {
+  color: #ffffff;
+}
+
+.graphso-theme-editorial .graphso-summary-text {
+  color: #cbd5e1;
+}
+
+.graphso-theme-editorial .graphso-news-image-frame {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  background: #0a1428;
+}
+
+.graphso-theme-editorial .graphso-news-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.graphso-theme-editorial .graphso-site-identity {
+  color: #60a5fa;
+}
+
+/* 2. BREAKING NEWS (فوری و پربیننده - پس‌زمینه زرشکی یاقوتی پرانرژی) */
+.graphso-theme-breaking_news {
+  background: linear-gradient(155deg, #350505 0%, #5c0d0d 50%, #831414 100%);
+  border: 2px solid #ef4444;
+  border-top: 6px solid #dc2626;
+  color: #ffffff;
+}
+
+.graphso-breaking-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #dc2626;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.graphso-breaking-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffffff;
+  animation: graphsoPulse 1.5s infinite;
+}
+
+.graphso-theme-breaking_news .graphso-headline {
+  color: #ffffff;
+}
+
+.graphso-theme-breaking_news .graphso-summary-text {
+  color: #fecaca;
+}
+
+.graphso-theme-breaking_news .graphso-news-image-frame {
+  border: 1.5px solid rgba(239, 68, 68, 0.4);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  background: #2b0404;
+}
+
+.graphso-theme-breaking_news .graphso-news-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.graphso-theme-breaking_news .graphso-site-identity {
+  color: #fca5a5;
+}
+
+/* 3. CLEAN MINIMAL (مینیمال مدرن - پس‌زمینه سبز زمردی با کادربندی ظریف) */
+.graphso-theme-clean_minimal {
+  background: linear-gradient(150deg, #022c22 0%, #064e3b 50%, #065f46 100%);
+  border: 2px solid #059669;
+  border-top: 5px solid #10b981;
+  border-radius: 16px;
+  color: #ffffff;
+  box-shadow: 0 8px 25px rgba(2, 44, 34, 0.35);
+}
+
+.graphso-clean-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(16, 185, 129, 0.22);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.graphso-theme-clean_minimal .graphso-headline {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.graphso-theme-clean_minimal .graphso-summary-text {
+  color: #d1fae5;
+}
+
+.graphso-theme-clean_minimal .graphso-news-image-frame {
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  background: #022c22;
+  border-radius: 12px;
+}
+
+.graphso-theme-clean_minimal .graphso-news-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.graphso-theme-clean_minimal .graphso-site-identity {
+  color: #34d399;
+}
+
+/* 4. DARK MAGAZINE (مجله‌ای دارک) */
+.graphso-theme-dark_magazine {
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #1e293b;
+}
+
+.graphso-theme-dark_magazine .graphso-headline {
+  color: #ffffff;
+}
+
+.graphso-theme-dark_magazine .graphso-summary-text {
+  color: #cbd5e1;
+}
+
+.graphso-theme-dark_magazine .graphso-news-footer {
+  border-top: 1px solid #1e293b;
+}
+
+.graphso-theme-dark_magazine .graphso-site-identity {
+  color: #818cf8;
+}
+
+.graphso-theme-dark_magazine .graphso-news-image-frame {
+  background: #1e293b;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+/* 5. CYBER GRADIENT (گرادیانت نئون رسانه) */
+.graphso-theme-cyber_gradient {
+  background: linear-gradient(145deg, #0f172a 0%, #1e1b4b 55%, #090d16 100%);
+  color: #f8fafc;
+  border: 1px solid #312e81;
+  border-top: 5px solid #38bdf8;
+}
+
+.graphso-cyber-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(56, 189, 248, 0.16);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.graphso-theme-cyber_gradient .graphso-headline {
+  color: #ffffff;
+}
+
+.graphso-theme-cyber_gradient .graphso-summary-text {
+  color: #cbd5e1;
+}
+
+.graphso-theme-cyber_gradient .graphso-news-footer {
+  border-top: 1px solid rgba(129, 140, 248, 0.25);
+}
+
+.graphso-theme-cyber_gradient .graphso-site-identity {
+  color: #38bdf8;
+}
+
+.graphso-theme-cyber_gradient .graphso-site-handle {
+  color: #94a3b8;
+}
+
+/* 6. CLASSIC PAPER (روزنامه کلاسیک) */
+.graphso-theme-classic_paper {
+  background: #faf8f5;
+  color: #1c1917;
+  border: 1px solid #d6d3d1;
+  border-top: 6px double #9a3412;
+}
+
+.graphso-paper-tag {
+  display: inline-block;
+  color: #9a3412;
+  border-bottom: 1.5px solid #9a3412;
+  padding-bottom: 2px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.graphso-theme-classic_paper .graphso-headline {
+  color: #1c1917;
+}
+
+.graphso-theme-classic_paper .graphso-summary-text {
+  color: #44403c;
+}
+
+.graphso-theme-classic_paper .graphso-news-footer {
+  border-top: 1px solid #e7e5e4;
+}
+
+.graphso-theme-classic_paper .graphso-site-identity {
+  color: #9a3412;
+}
+
+/* 1. Headline at the TOP */
+.graphso-news-header {
+  margin-bottom: 14px;
+}
+
+.graphso-news-header .graphso-headline {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+/* 2. Image in the MIDDLE (Exact 952:420 Square & 952:720 Story slot ratios matching 1080p Canvas) */
+.graphso-news-image-frame {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: #f1f5f9;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+}
+
+.is-square-format .graphso-news-image-frame {
+  aspect-ratio: 952 / 420;
+  height: auto;
+}
+
+.is-story-format .graphso-news-image-frame {
+  aspect-ratio: 952 / 720;
+  height: auto;
+}
+
+.graphso-news-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.graphso-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+}
+
+.graphso-image-placeholder .dashicons {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+}
+
+/* 3. Summary BELOW Image */
+.graphso-news-body {
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.graphso-summary-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #334155;
+  white-space: pre-line;
+}
+
+/* 4. Footer: Deterministic Brand Identity (Icon/Logo + Name + Handle + QR) */
+.graphso-news-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.graphso-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.graphso-footer-icon-badge {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--graphso-primary, #2563eb);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.graphso-theme-dark_magazine .graphso-footer-icon-badge,
+.graphso-theme-cyber_gradient .graphso-footer-icon-badge {
+  background: rgba(255, 255, 255, 0.1);
+  color: #38bdf8;
+}
+
+.graphso-footer-brand-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.graphso-site-identity {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--graphso-primary, #2563eb);
+  letter-spacing: 0.2px;
+}
+
+.graphso-site-handle {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  direction: ltr;
+  text-align: left;
+}
+
+.graphso-theme-dark_magazine .graphso-site-handle {
+  color: #94a3b8;
+}
+
+.graphso-footer-logo {
+  max-height: 28px;
+  width: auto;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.graphso-footer-qr {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  padding: 2px;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graphso-qr-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* EDITORIAL TEMPLATE */
+.graphso-editorial-layout {
+  padding: 24px;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.graphso-editorial-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #f1f5f9;
+  margin-bottom: 16px;
+}
+
+.graphso-brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.graphso-logo-img {
+  height: 24px;
+  width: auto;
+}
+
+.graphso-header-meta {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.graphso-tag-pill {
+  background: var(--graphso-primary, #dc2626);
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.graphso-time-pill {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.graphso-editorial-image {
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.graphso-image-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(0, 0, 0, 0.4) 100%);
+  border-radius: 10px;
+}
+
+.graphso-headline {
+  font-size: 20px;
+  line-height: 1.45;
+  font-weight: 800;
+  margin: 0 0 14px;
+  color: #0f172a;
+}
+
+.graphso-bullets-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.graphso-bullet-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.graphso-bullet-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--graphso-primary, #dc2626);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.graphso-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.graphso-qr-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.graphso-qr-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+.graphso-qr-label {
+  font-size: 11px;
+  color: #64748b;
+  max-width: 100px;
+  line-height: 1.25;
+}
+
+.graphso-domain-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+/* MODERN GLASSMORPHISM */
+.graphso-glass-layout {
+  min-height: 450px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  padding: 20px;
+  color: #ffffff;
+  position: relative;
+}
+
+.graphso-glass-panel {
+  width: 100%;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.graphso-glass-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.graphso-dot-active {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.graphso-glass-badge {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.graphso-headline-glass {
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.graphso-glass-point {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+.graphso-glass-num {
+  font-weight: 800;
+  color: var(--graphso-primary, #38bdf8);
+  font-size: 13px;
+}
+
+.graphso-glass-quote {
+  margin-top: auto;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  font-size: 13px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #cbd5e1;
+}
+
+.graphso-glass-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 14px;
+}
+
+/* CYBER TECH DARK */
+.graphso-cyber-layout {
+  background: #090d16;
+  color: #f8fafc;
+  padding: 24px;
+  border: 1px solid #1e293b;
+  position: relative;
+}
+
+.graphso-cyber-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6, #ec4899);
+}
+
+.graphso-cyber-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.graphso-cyber-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #06b6d4;
+  box-shadow: 0 0 8px #06b6d4;
+}
+
+.graphso-cyber-tag {
+  color: #06b6d4;
+  border: 1px solid rgba(6, 182, 212, 0.4);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.graphso-cyber-title {
+  font-size: 20px;
+  color: #ffffff;
+  margin: 0 0 16px;
+  font-weight: 800;
+}
+
+.graphso-cyber-terminal {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+.graphso-cyber-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #94a3b8;
+}
+
+.graphso-cyber-prompt {
+  color: #06b6d4;
+  font-weight: 700;
+}
+
+.graphso-cyber-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.graphso-cyber-qr {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+/* SOCIAL TOOLBAR & VISITOR ACTION BAR */
+.graphso-social-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  gap: 10px;
+}
+
+.graphso-primary-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.graphso-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 5px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.graphso-btn-download {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.graphso-btn-download:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.graphso-btn-native-share {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.graphso-btn-native-share:hover {
+  background: #1e293b;
+  transform: translateY(-1px);
+}
+
+.graphso-btn-copy-summary {
+  background: #ffffff;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+.graphso-btn-copy-summary:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.graphso-btn-instagram-story {
+  width: 100%;
+  background: linear-gradient(135deg, #f58529 0%, #dd2a7b 52%, #8134af 100%);
+  color: #ffffff;
+  padding: 8px 12px;
+  box-shadow: 0 4px 12px rgba(221, 42, 123, 0.24);
+}
+
+.graphso-btn-instagram-story:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(221, 42, 123, 0.32);
+}
+
+.graphso-btn-instagram-story:disabled {
+  opacity: 0.72;
+  cursor: wait;
+  transform: none;
+}
+
+.graphso-share-networks-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.graphso-share-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+}
+
+.graphso-icon-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 10px;
+  font-weight: 800;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.graphso-icon-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.graphso-share-telegram { background: #229ed9; }
+.graphso-share-whatsapp { background: #25d366; }
+.graphso-share-x { background: #0f172a; }
+.graphso-share-linkedin { background: #0a66c2; }
+
+.graphso-visitor-toast {
+  margin-top: 14px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #065f46;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(6, 95, 70, 0.25);
+}

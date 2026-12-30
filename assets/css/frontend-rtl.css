@@ -1,0 +1,44 @@
+/**
+ * Graphso Frontend RTL Styles
+ */
+.graphso-frontend-wrapper {
+  direction: rtl;
+  text-align: right;
+}
+
+.graphso-editorial-header {
+  flex-direction: row-reverse;
+}
+
+.graphso-card-footer {
+  flex-direction: row-reverse;
+}
+
+.graphso-qr-box {
+  flex-direction: row-reverse;
+}
+
+.graphso-glass-top {
+  flex-direction: row-reverse;
+}
+
+.graphso-glass-footer {
+  flex-direction: row-reverse;
+}
+
+.graphso-cyber-header {
+  flex-direction: row-reverse;
+}
+
+.graphso-cyber-footer {
+  flex-direction: row-reverse;
+}
+
+.graphso-social-toolbar {
+  flex-direction: row-reverse;
+}
+
+.graphso-bullet-dot {
+  margin-left: 0;
+  margin-right: 0;
+}

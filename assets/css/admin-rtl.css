@@ -1,0 +1,29 @@
+/**
+ * Graphso Admin RTL Styles
+ */
+.graphso-wrap.is-rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.graphso-wrap.is-rtl .graphso-header {
+  flex-direction: row-reverse;
+}
+
+.graphso-wrap.is-rtl .graphso-logo-area {
+  flex-direction: row-reverse;
+}
+
+.graphso-wrap.is-rtl .tpl-badge {
+  left: auto;
+  right: 6px;
+}
+
+.graphso-wrap.is-rtl .graphso-template-item input[type="radio"] {
+  right: auto;
+  left: 12px;
+}
+
+.graphso-wrap.is-rtl .graphso-mb-header {
+  flex-direction: row-reverse;
+}
